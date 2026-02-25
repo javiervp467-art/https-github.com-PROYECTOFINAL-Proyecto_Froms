@@ -1,0 +1,120 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{2B01FC93-3019-446F-839D-CD15E69A866A}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Proyecto_Froms</RootNamespace>
+    <AssemblyName>Proyecto_Froms</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Registro_de_atencion_medica.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Registro_de_atencion_medica.Designer.cs">
+      <DependentUpon>Registro_de_atencion_medica.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Triaje.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Triaje.Designer.cs">
+      <DependentUpon>Triaje.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Diagnostico.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Diagnostico.Designer.cs">
+      <DependentUpon>Diagnostico.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Tratamiento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tratamiento.Designer.cs">
+      <DependentUpon>Tratamiento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Disponibilidad_medica.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Disponibilidad_medica.Designer.cs">
+      <DependentUpon>Disponibilidad_medica.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Historial_clinico.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Historial_clinico.Designer.cs">
+      <DependentUpon>Historial_clinico.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login.Designer.cs">
+      <DependentUpon>Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControl1.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControl1.Designer.cs">
+      <DependentUpon>UserControl1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Service Include="{94E38DFF-614B-4cbd-B67C-F211BB35CE8B}" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Registro_de_atencion_medica.resx">
+      <DependentUpon>Registro_de_atencion_medica.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Triaje.resx">
+      <DependentUpon>Triaje.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Diagnostico.resx">
+      <DependentUpon>Diagnostico.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tratamiento.resx">
+      <DependentUpon>Tratamiento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Disponibilidad_medica.resx">
+      <DependentUpon>Disponibilidad_medica.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Historial_clinico.resx">
+      <DependentUpon>Historial_clinico.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login.resx">
+      <DependentUpon>Login.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
